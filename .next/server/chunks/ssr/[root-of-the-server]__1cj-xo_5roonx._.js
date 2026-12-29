@@ -1,0 +1,3 @@
+module.exports=[38872,a=>{"use strict";let b={src:a.i(26758).default,width:48,height:48};a.s(["default",0,b])},1114,a=>{"use strict";var b=a.i(7997);a.s(["default",0,function(){return(0,b.jsx)("div",{className:"website-wrapper",children:(0,b.jsx)("div",{className:"centered",children:(0,b.jsx)("h1",{className:"header-default",children:"Reels"})})})}])},93695,(a,b,c)=>{b.exports=a.x("next/dist/shared/lib/no-fallback-error.external.js",()=>require("next/dist/shared/lib/no-fallback-error.external.js"))},26758,a=>{a.v("/_next/static/media/favicon.117ezoe8m31dk.ico"+(globalThis.NEXT_CLIENT_ASSET_SUFFIX||""))},64635,function(a){a.n(a.i(1114))}];
+
+//# sourceMappingURL=%5Broot-of-the-server%5D__1cj-xo_5roonx._.js.map

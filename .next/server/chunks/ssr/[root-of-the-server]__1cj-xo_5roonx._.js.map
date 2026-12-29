@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../app/favicon.ico.mjs%20%28structured%20image%20object%29"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 48, height: 48 }\n"],"names":["src","width","height"],"mappings":"MACe,CAAEA,IADjB,AACiBA,EADjB,CAAA,CAAA,OACiBA,OAAG,CAAEC,MAAO,GAAIC,OAAQ,EAAG"}},
+    {"offset": {"line": 0, "column": 110}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 133}, "map": {"version":3,"sources":["../../../../app/reels/page.tsx"],"sourcesContent":["export default function Reels() {\n    return (\n        <div className=\"website-wrapper\">\n            <div className=\"centered\">\n                <h1 className=\"header-default\">Reels</h1>\n            </div>\n        </div>\n    );\n}\n"],"names":["Reels","className"],"mappings":"iCAAe,SAASA,EACpB,MACI,CAAA,EAAA,EAAA,GAAA,EAAC,MAAA,CAAIC,UAAU,2BACX,CAAA,EAAA,EAAA,GAAA,EAAC,MAAA,CAAIA,UAAU,oBACX,CAAA,EAAA,EAAA,GAAA,EAAC,KAAA,CAAGA,UAAU,0BAAiB,aAI/C"}},
+    {"offset": {"line": 0, "column": 353}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 360}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 504}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 511}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 610}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 617}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 644}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

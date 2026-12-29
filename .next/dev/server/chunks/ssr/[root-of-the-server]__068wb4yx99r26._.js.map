@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///Users/adalian/Desktop/instaclone-proj-fes/instaclone-proj-fes/app/favicon.ico.mjs%20(structured%20image%20object)"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 48, height: 48 }\n"],"names":["src","width","height"],"mappings":";;;;AAAA;;uCACe;IAAEA,KAAAA,mIAAG;IAAEC,OAAO;IAAIC,QAAQ;AAAG"}},
+    {"offset": {"line": 17, "column": 0}, "map": {"version":3,"sources":["file:///Users/adalian/Desktop/instaclone-proj-fes/instaclone-proj-fes/app/profile/page.tsx"],"sourcesContent":["export default function Profiles() {\n    return (\n        <main className=\"website-wrapper\">\n            <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n            <title>Instaclone</title>\n            <div className=\"centered\">\n                <h1 className=\"header-default\">Profiles</h1>\n                <p>Welcome to all available profiles. Click on each to navigate to that individual's profile.</p>\n                \n            </div>\n        </main>\n    );\n}"],"names":["Profiles","className","name","content"],"mappings":";;;;;;AAAe,SAASA;IACpB,qBACI,8OAAC;QAAKC,WAAU;;0BACZ,8OAAC;gBAAKC,MAAK;gBAAWC,SAAQ;;;;;;0BAC9B,8OAAC;0BAAM;;;;;;0BACP,8OAAC;gBAAIF,WAAU;;kCACX,8OAAC;wBAAGA,WAAU;kCAAiB;;;;;;kCAC/B,8OAAC;kCAAE;;;;;;;;;;;;;;;;;;AAKnB"}}]
+}

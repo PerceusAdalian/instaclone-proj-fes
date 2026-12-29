@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///Users/adalian/Desktop/instaclone-proj-fes/instaclone-proj-fes/app/explore/page.tsx"],"sourcesContent":["export default function Reels() {\n    return (\n        <div className=\"website-wrapper\">\n            <div className=\"centered\">\n                <h1 className=\"header-default\">Reels</h1>\n            </div>\n        </div>\n    );\n}\n"],"names":["Reels","className"],"mappings":";;;;;;AAAe,SAASA;IACpB,qBACI,8OAAC;QAAIC,WAAU;kBACX,cAAA,8OAAC;YAAIA,WAAU;sBACX,cAAA,8OAAC;gBAAGA,WAAU;0BAAiB;;;;;;;;;;;;;;;;AAI/C"}},
+    {"offset": {"line": 36, "column": 0}, "map": {"version":3,"sources":["file:///Users/adalian/Desktop/instaclone-proj-fes/instaclone-proj-fes/app/favicon.ico.mjs%20(structured%20image%20object)"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 48, height: 48 }\n"],"names":["src","width","height"],"mappings":";;;;AAAA;;uCACe;IAAEA,KAAAA,mIAAG;IAAEC,OAAO;IAAIC,QAAQ;AAAG"}}]
+}
