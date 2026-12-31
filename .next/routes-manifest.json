@@ -28,7 +28,16 @@
       "routeKeys": {
         "nxtPusername": "nxtPusername"
       },
-      "namedRegex": "^/profile/(?<nxtPusername>[^/]+?)(?:/)?$"
+      "namedRegex": "^/profile/(?<nxtPusername>[^/]+?)(?:/)?$",
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/profile/[username].segments/profile/$d$username$segment",
+          "source": "^/profile/(?<nxtPusername>[^/]+?)\\.segments/profile/\\$d\\$username(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPusername": "nxtPusername"
+          }
+        }
+      ]
     }
   ],
   "staticRoutes": [
@@ -49,6 +58,12 @@
       "regex": "^/_not\\-found(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/explore",
+      "regex": "^/explore(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/explore(?:/)?$"
     },
     {
       "page": "/favicon.ico",

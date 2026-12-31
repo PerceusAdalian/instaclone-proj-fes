@@ -1,5 +1,11 @@
 @import "tailwindcss";
 
+* {
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
@@ -107,6 +113,12 @@ h1, h2, h3, h4, h5, h6 {
   }
 }
 
+.row {
+  width: 100%;
+  max-width: 800px;
+  text-align: center;
+}
+
 .content {
   text-align: center;
   margin-top: 20px;
@@ -120,10 +132,29 @@ h1, h2, h3, h4, h5, h6 {
   background: var(--background);
   border: 1px solid var(--foreground);
   border-radius: 32px;
+  transition: all 0.45s ease;
 }
 
 input:focus {
   color: var(--foreground);
   outline: none;
   filter: drop-shadow(0 4px 4px var(--special));
+  transform: scale(1.2);
+  margin: 16px 16px;
+}
+
+.profile--preview {
+  padding: 8px 12px;
+  margin-top: 16px;
+  background: var(--background);
+  border: 2px solid var(--special);
+  border-radius: 32px;
+}
+
+.error--artifact {
+  padding: 8px 0;
+  margin: 16px 0;
+  border: 2px solid var(--special);
+  border-radius: 32px;
+  cursor: default;
 }

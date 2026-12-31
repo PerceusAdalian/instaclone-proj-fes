@@ -1,10 +1,10 @@
-import { profile } from "console";
-import Profiles from "../page";  
+import profiles from "../../profiles";
+
+export const instant = false;
 
 export default async function ProfilePage({ params }: { params: Promise<{ username: string }> }) {
     const { username } = await params;
 
-    const profiles = Profiles();
     const profile = Object.prototype.hasOwnProperty.call(profiles, username)
         ? profiles[username as keyof typeof profiles]
         : undefined;
@@ -32,7 +32,7 @@ export default async function ProfilePage({ params }: { params: Promise<{ userna
             <title>Instaclone</title>
             <div className="centered">
                 <h1>{renderUserName()}</h1>
-                <h2>Hi there, I'm {profile.fullName}</h2>
+                <h2>Hi there, I&apos;m {profile.fullName}</h2>
                 <p>Followers: {profile.followers}</p>
                 <p>{profile.bio}</p>
             </div>
