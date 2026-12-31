@@ -23,6 +23,11 @@ export default function Home() {
                 All Profiles
               </Link>
             </button>
+            <button className="button">
+              <Link href="/explore" passHref>
+                Expore
+              </Link>
+            </button>
           </div>
         </div>
       </div>

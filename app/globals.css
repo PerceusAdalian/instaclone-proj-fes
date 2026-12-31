@@ -112,3 +112,18 @@ h1, h2, h3, h4, h5, h6 {
   margin-top: 20px;
   margin-bottom: 20px;
 }
+
+.input-field {
+  display: block;
+  padding: 8px 16px;
+  margin: 8px 16px;
+  background: var(--background);
+  border: 1px solid var(--foreground);
+  border-radius: 32px;
+}
+
+input:focus {
+  color: var(--foreground);
+  outline: none;
+  filter: drop-shadow(0 4px 4px var(--special));
+}

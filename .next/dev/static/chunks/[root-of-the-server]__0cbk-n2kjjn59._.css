@@ -528,4 +528,19 @@ h1, h2, h3, h4, h5, h6 {
   margin-bottom: 20px;
 }
 
+.input-field {
+  background: var(--background);
+  border: 1px solid var(--foreground);
+  border-radius: 32px;
+  margin: 8px 16px;
+  padding: 8px 16px;
+  display: block;
+}
+
+input:focus {
+  color: var(--foreground);
+  filter: drop-shadow(0 4px 4px var(--special));
+  outline: none;
+}
+
 /*# sourceMappingURL=%5Broot-of-the-server%5D__0cbk-n2kjjn59._.css.map*/

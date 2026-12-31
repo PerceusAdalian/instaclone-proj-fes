@@ -4,5 +4,6 @@
   "/favicon.ico/route": "/favicon.ico",
   "/page": "/",
   "/profile/[username]/page": "/profile/[username]",
+  "/profile/page": "/profile",
   "/reels/page": "/reels"
 }

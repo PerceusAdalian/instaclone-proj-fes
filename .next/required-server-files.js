@@ -106,7 +106,7 @@ self.__SERVER_FILES_MANIFEST={
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "/Users/adalian/Desktop/instaclone-proj-fes/instaclone-proj-fes",
+    "outputFileTracingRoot": "/Users/adalian/Desktop/instaclone-proj-fes",
     "enablePrerenderSourceMaps": true,
     "cacheComponents": true,
     "cacheLife": {
@@ -353,12 +353,12 @@ self.__SERVER_FILES_MANIFEST={
           "as": "*.css"
         }
       },
-      "root": "/Users/adalian/Desktop/instaclone-proj-fes/instaclone-proj-fes"
+      "root": "/Users/adalian/Desktop/instaclone-proj-fes"
     },
-    "repoRoot": "/Users/adalian/Desktop/instaclone-proj-fes/instaclone-proj-fes",
+    "repoRoot": "/Users/adalian/Desktop/instaclone-proj-fes",
     "distDirRoot": ".next"
   },
-  "appDir": "/Users/adalian/Desktop/instaclone-proj-fes/instaclone-proj-fes",
+  "appDir": "/Users/adalian/Desktop/instaclone-proj-fes",
   "relativeAppDir": "",
   "files": [
     ".next/package.json",
